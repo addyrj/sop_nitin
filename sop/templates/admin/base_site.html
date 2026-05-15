@@ -1,0 +1,16 @@
+{% extends "admin/base_site.html" %}
+{% load static %}
+
+{% block branding %}
+<a href="{% url 'admin:index' %}" class="brand-link" id="jazzy-logo">
+
+    <img src="{% static 'vendor/adminlte/img/AdminLTELogo.png' %}"
+         class="img-circle brand-image elevation-3"
+         style="opacity: .8">
+
+    <span class="brand-text font-weight-light">
+        werew
+    </span>
+
+</a>
+{% endblock %}
